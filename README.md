@@ -4,22 +4,22 @@ I’m Can, a frontend engineer in Munich. I build applications with TypeScript, 
 
 ## Try these in your browser
 
-[**Numismatist**](https://oguzcankoseoglu.github.io/numismatist/) · [**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)
+[**Numismatist**](https://oguzcankoseoglu.github.io/numismatist/?v=14c7f9ee2bc8&lang=en) · [Kassensturz auf Deutsch](https://oguzcankoseoglu.github.io/numismatist/?v=14c7f9ee2bc8&lang=de) &nbsp;&nbsp; [**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=80fa9b70e8fa) · [Play *Autumn Leaves*](https://oguzcankoseoglu.github.io/daily-changes/?v=80fa9b70e8fa#autumnleaves)
 
 <p>
-  <a href="https://oguzcankoseoglu.github.io/numismatist/"><img width="51%" alt="Inspect a euro coin tray in Numismatist" src="https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp?v=615f4e9"></a>
-  <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f"><img width="47%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f"></a>
+  <a href="https://oguzcankoseoglu.github.io/numismatist/?v=14c7f9ee2bc8"><img width="52%" alt="Inspect six euro coins and count a till in Numismatist" src="https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp?v=0ffa503"></a>
+  <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=80fa9b70e8fa#autumnleaves"><img width="46%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=80fa9b70e8fa"></a>
 </p>
 
-**[Numismatist](https://github.com/oguzcankoseoglu/numismatist)** · Python, OpenCV, Flask, SQLite<br>
-My Raspberry Pi capstone started with a coin tray and a camera. Photograph a tray of loose change, calibrate against a known coin and check each euro estimate before exporting the measurements.
+**[Numismatist](https://github.com/oguzcankoseoglu/numismatist)** · JavaScript, Python, OpenCV, Flask, SQLite<br>
+My Raspberry Pi capstone started with a coin tray and a camera. Now you can close a till in your browser. Photograph the coins, check the estimates and add the banknotes. Numismatist compares the count with the till and works out which coins and notes to leave for the next shift. Your photo stays on your device.
 
 **[Room 32](https://github.com/oguzcankoseoglu/daily-changes)** · JavaScript, TypeScript, Web Audio<br>
-I wanted a different tune from *The Real Book* every day. Try *Autumn Leaves*, mute the piano and play the bridge with bass and drums. You can also bring your own PDF.
+I wanted a different tune from *The Real Book* every day. On guitar, try muting the piano and looping the bridge with bass and drums. Pick one of 20 standards or open your own PDF and check the chords against the page.
 
 ## Other projects
 
-**[Common Hours](https://github.com/oguzcankoseoglu/CSharptrials)** · C#, .NET 10, Blazor, ASP.NET Core · [Open the planner](https://oguzcankoseoglu.github.io/CSharptrials/)<br>
+**[Common Hours](https://github.com/oguzcankoseoglu/CSharptrials)** · C#, .NET 10, Blazor, ASP.NET Core · [Open the planner](https://oguzcankoseoglu.github.io/CSharptrials/?v=fb5a9bf)<br>
 When New York and Berlin change clocks on different Sundays, the same meeting can land an hour off. Drag a time across the schedule to check every city, share a link or save a calendar event.
 
 **[Benimle Yaz](https://github.com/oguzcankoseoglu/null-pointer-acik-hack)** · Null Pointer · AçıkHack 2019<br>
