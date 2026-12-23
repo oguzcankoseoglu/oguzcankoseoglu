@@ -2,12 +2,12 @@
 
 I’m Can, a frontend engineer in Munich. I build applications with TypeScript, React and Vue, and I play guitar in **Cat Junction**, the eight-piece band I lead.
 
-## Selected projects
+## Try these in your browser
 
-[**Numismatist**](https://github.com/oguzcankoseoglu/numismatist) · [**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)
+[**Numismatist**](https://oguzcankoseoglu.github.io/numismatist/) · [**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)
 
 <p>
-  <a href="https://github.com/oguzcankoseoglu/numismatist"><img width="51%" alt="Inspect a euro coin tray in Numismatist" src="https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp?v=615f4e9"></a>
+  <a href="https://oguzcankoseoglu.github.io/numismatist/"><img width="51%" alt="Inspect a euro coin tray in Numismatist" src="https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp?v=615f4e9"></a>
   <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f"><img width="47%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f"></a>
 </p>
 
