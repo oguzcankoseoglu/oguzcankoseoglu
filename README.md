@@ -1,20 +1,20 @@
-![Oğuz Can Köseoğlu · Senior Frontend Engineer and guitarist](header.svg)
+![Oğuz Can Köseoğlu · Senior Frontend Engineer and guitarist · 2011 Les Paul Traditional in Heritage Cherry Sunburst](header.webp)
 
 I’m Can, a frontend engineer in Munich. I build web apps with TypeScript, React and Vue. I also play guitar and lead **Cat Junction**, an eight-piece band.
 
 ## Featured projects
 
-**[Open Daily Changes in your browser ↗](https://oguzcankoseoglu.github.io/daily-changes/)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
+**[Open Daily Changes in your browser](https://oguzcankoseoglu.github.io/daily-changes/)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
 
-[![Daily Changes, a daily jazz standard and a practice timer](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp)](https://oguzcankoseoglu.github.io/daily-changes/) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
+[![Daily Changes playing along with a PDF chord chart](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp)](https://oguzcankoseoglu.github.io/daily-changes/) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
 :--- | :---
 **[Daily Changes](https://oguzcankoseoglu.github.io/daily-changes/)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
-I wanted a different tune from *The Real Book* every day. The picker now includes a practice timer and a metronome that clicks on 2 and 4. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
+I wanted a different tune from *The Real Book* every day. Now I can open a PDF, check the chords and loop the bridge with a trio. Try the sample book and mute the piano to play along. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
 TypeScript · JavaScript · Web Audio | Python · OpenCV · Flask · SQLite
 
 ### [Null Pointer](https://github.com/oguzcankoseoglu/null-pointer-acik-hack) · AçıkHack 2019 winner
 
-Two teammates and I built a Chrome extension that suggests words while you type. I connected the JavaScript interface to our Flask and TensorFlow service and showed three options without replacing the writer’s text.
+Kenan, Evren and I built a Turkish writing assistant. I connected the Chrome extension to our Flask and TensorFlow service at the hackathon. The current version runs locally and offers three next-word choices, sentence summaries and an optional Wikiquote search.
 
 ## Work
 
