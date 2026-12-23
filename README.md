@@ -1,20 +1,29 @@
 ![Oğuz Can Köseoğlu · Senior Frontend Engineer and guitarist · 2011 Les Paul Traditional in Heritage Cherry Sunburst](header.webp)
 
-I’m Can, a frontend engineer in Munich. I build web apps with TypeScript, React and Vue. I also play guitar and lead **Cat Junction**, an eight-piece band.
+I’m Can, a frontend engineer in Munich. I build applications with TypeScript, React and Vue, and I play guitar in **Cat Junction**, the eight-piece band I lead.
 
-## Featured projects
+## Try these in your browser
 
-**[Open Room 32 in your browser](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
+[**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f) · [**Common Hours**](https://oguzcankoseoglu.github.io/CSharptrials/)
 
-[![Autumn Leaves on the Room 32 music stand](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f)](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
-:--- | :---
-**[Room 32](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
-I built this to pick a different standard every day. Try *Autumn Leaves*, mute the piano and play the bridge with bass and drums. You can also open a PDF of your own fake book. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
-TypeScript · JavaScript · Web Audio | Python · OpenCV · Flask · SQLite
+<p>
+  <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f"><img width="46%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f"></a>
+  <a href="https://oguzcankoseoglu.github.io/CSharptrials/"><img width="52%" alt="Compare working hours in Berlin, New York and London with Common Hours" src="https://raw.githubusercontent.com/oguzcankoseoglu/CSharptrials/master/docs/timetable.webp"></a>
+</p>
 
-### [Null Pointer](https://github.com/oguzcankoseoglu/null-pointer-acik-hack) · AçıkHack 2019 winner
+**[Room 32](https://github.com/oguzcankoseoglu/daily-changes)** · JavaScript, TypeScript, Web Audio<br>
+I wanted a different tune from *The Real Book* every day. Try *Autumn Leaves*, mute the piano and play the bridge with bass and drums. You can also bring your own PDF.
 
-Kenan, Evren and I built a Turkish writing assistant. I connected the Chrome extension to our Flask and TensorFlow service at the hackathon. The current version runs locally and offers three next-word choices, sentence summaries and an optional Wikiquote search.
+**[Common Hours](https://github.com/oguzcankoseoglu/CSharptrials)** · C#, .NET 10, Blazor, ASP.NET Core<br>
+When New York and Berlin change clocks on different Sundays, the same meeting can land an hour off. Drag a time across the schedule to check every city, share a link or save a calendar event.
+
+## Other projects
+
+**[Numismatist](https://github.com/oguzcankoseoglu/numismatist)** · Python, OpenCV, Flask, SQLite<br>
+My Raspberry Pi capstone now runs on a laptop. Inspect the demo tray or photograph your own coins and check the measurements.
+
+**[Benimle Yaz](https://github.com/oguzcankoseoglu/null-pointer-acik-hack)** · Null Pointer, AçıkHack 2019 winner<br>
+Kenan, Evren and I built a Turkish writing assistant. I connected our Chrome extension to a Flask and TensorFlow service. The current version runs locally and offers next-word suggestions, summaries and an optional Wikiquote search.
 
 ## Work
 
