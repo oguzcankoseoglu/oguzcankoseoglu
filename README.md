@@ -4,9 +4,11 @@ I’m Can, a frontend engineer in Munich. I build web apps with TypeScript, Reac
 
 ## Featured projects
 
-[![Daily Changes, a daily jazz standard and a practice timer](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp)](https://github.com/oguzcankoseoglu/daily-changes) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
+**[Open Daily Changes in your browser ↗](https://oguzcankoseoglu.github.io/daily-changes/)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
+
+[![Daily Changes, a daily jazz standard and a practice timer](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp)](https://oguzcankoseoglu.github.io/daily-changes/) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
 :--- | :---
-**[Daily Changes](https://github.com/oguzcankoseoglu/daily-changes)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
+**[Daily Changes](https://oguzcankoseoglu.github.io/daily-changes/)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
 I wanted a different tune from *The Real Book* every day. The picker now includes a practice timer and a metronome that clicks on 2 and 4. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
 TypeScript · JavaScript · Web Audio | Python · OpenCV · Flask · SQLite
 
