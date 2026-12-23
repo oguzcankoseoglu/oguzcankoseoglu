@@ -2,27 +2,27 @@
 
 I’m Can, a frontend engineer in Munich. I build applications with TypeScript, React and Vue, and I play guitar in **Cat Junction**, the eight-piece band I lead.
 
-## Try these in your browser
+## Selected projects
 
-[**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f) · [**Common Hours**](https://oguzcankoseoglu.github.io/CSharptrials/)
+[**Numismatist**](https://github.com/oguzcankoseoglu/numismatist) · [**Room 32**](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)
 
 <p>
-  <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f"><img width="46%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f"></a>
-  <a href="https://oguzcankoseoglu.github.io/CSharptrials/"><img width="52%" alt="Compare working hours in Berlin, New York and London with Common Hours" src="https://raw.githubusercontent.com/oguzcankoseoglu/CSharptrials/master/docs/timetable.webp"></a>
+  <a href="https://github.com/oguzcankoseoglu/numismatist"><img width="51%" alt="Inspect a euro coin tray in Numismatist" src="https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp?v=615f4e9"></a>
+  <a href="https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f"><img width="47%" alt="Play Autumn Leaves with the Room 32 trio" src="https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f"></a>
 </p>
+
+**[Numismatist](https://github.com/oguzcankoseoglu/numismatist)** · Python, OpenCV, Flask, SQLite<br>
+My Raspberry Pi capstone started with a coin tray and a camera. Photograph a tray of loose change, calibrate against a known coin and check each euro estimate before exporting the measurements.
 
 **[Room 32](https://github.com/oguzcankoseoglu/daily-changes)** · JavaScript, TypeScript, Web Audio<br>
 I wanted a different tune from *The Real Book* every day. Try *Autumn Leaves*, mute the piano and play the bridge with bass and drums. You can also bring your own PDF.
 
-**[Common Hours](https://github.com/oguzcankoseoglu/CSharptrials)** · C#, .NET 10, Blazor, ASP.NET Core<br>
-When New York and Berlin change clocks on different Sundays, the same meeting can land an hour off. Drag a time across the schedule to check every city, share a link or save a calendar event.
-
 ## Other projects
 
-**[Numismatist](https://github.com/oguzcankoseoglu/numismatist)** · Python, OpenCV, Flask, SQLite<br>
-My Raspberry Pi capstone now runs on a laptop. Inspect the demo tray or photograph your own coins and check the measurements.
+**[Common Hours](https://github.com/oguzcankoseoglu/CSharptrials)** · C#, .NET 10, Blazor, ASP.NET Core · [Open the planner](https://oguzcankoseoglu.github.io/CSharptrials/)<br>
+When New York and Berlin change clocks on different Sundays, the same meeting can land an hour off. Drag a time across the schedule to check every city, share a link or save a calendar event.
 
-**[Benimle Yaz](https://github.com/oguzcankoseoglu/null-pointer-acik-hack)** · Null Pointer, AçıkHack 2019 winner<br>
+**[Benimle Yaz](https://github.com/oguzcankoseoglu/null-pointer-acik-hack)** · Null Pointer · AçıkHack 2019<br>
 Kenan, Evren and I built a Turkish writing assistant. I connected our Chrome extension to a Flask and TensorFlow service. The current version runs locally and offers next-word suggestions, summaries and an optional Wikiquote search.
 
 ## Work
