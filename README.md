@@ -4,12 +4,12 @@ I’m Can, a frontend engineer in Munich. I build web apps with TypeScript, Reac
 
 ## Featured projects
 
-**[Open Room 32 in your browser](https://oguzcankoseoglu.github.io/daily-changes/?v=7e5d9e1a62d1)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
+**[Open Room 32 in your browser](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)** · [Source code](https://github.com/oguzcankoseoglu/daily-changes)
 
-[![Room 32 playing along with a PDF chord chart](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=7e5d9e1a62d1)](https://oguzcankoseoglu.github.io/daily-changes/?v=7e5d9e1a62d1) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
+[![Autumn Leaves on the Room 32 music stand](https://raw.githubusercontent.com/oguzcankoseoglu/daily-changes/master/preview.webp?v=e2a3c4c7be8f)](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f) | [![Numismatist, a coin inspection tool](https://raw.githubusercontent.com/oguzcankoseoglu/numismatist/master/preview.webp)](https://github.com/oguzcankoseoglu/numismatist)
 :--- | :---
-**[Room 32](https://oguzcankoseoglu.github.io/daily-changes/?v=7e5d9e1a62d1)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
-I wanted a different tune from *The Real Book* every day. Now I can open a PDF, check the chords and loop the bridge with a trio. Choose **Play a study** and mute the piano to comp on guitar. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
+**[Room 32](https://oguzcankoseoglu.github.io/daily-changes/?v=e2a3c4c7be8f)** | **[Numismatist](https://github.com/oguzcankoseoglu/numismatist)**
+I built this to pick a different standard every day. Try *Autumn Leaves*, mute the piano and play the bridge with bass and drums. You can also open a PDF of your own fake book. | My Raspberry Pi capstone now runs on a laptop. Try the demo tray, then count coins in your own photo and check the measurements.
 TypeScript · JavaScript · Web Audio | Python · OpenCV · Flask · SQLite
 
 ### [Null Pointer](https://github.com/oguzcankoseoglu/null-pointer-acik-hack) · AçıkHack 2019 winner
